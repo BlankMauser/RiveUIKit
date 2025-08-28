@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 71a6676e5a0d9db4ab23197128efed44
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 241774
+  packageName: Gimme DOTS Geometry
+  packageVersion: 2.0.7
+  assetPath: Assets/GimmeDOTSGeometry/Samples/ConcaveHull/Prefabs/Hull.prefab
+  uploadId: 738471

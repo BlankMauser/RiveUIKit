@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: c814fb39e6ecb864290d3bb1cc5c7827
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 2100000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 241774
+  packageName: Gimme DOTS Geometry
+  packageVersion: 2.0.7
+  assetPath: Assets/GimmeDOTSGeometry/Samples/2DKDTree/Materials/Line.mat
+  uploadId: 738471

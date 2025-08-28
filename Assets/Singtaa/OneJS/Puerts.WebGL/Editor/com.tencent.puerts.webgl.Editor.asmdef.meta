@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 8f7719f2cbec53448b9c9e8b3dbf03ed
+AssemblyDefinitionImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 221317
+  packageName: OneJS
+  packageVersion: 2.2.5
+  assetPath: Assets/Singtaa/OneJS/Puerts.WebGL/Editor/com.tencent.puerts.webgl.Editor.asmdef
+  uploadId: 779887

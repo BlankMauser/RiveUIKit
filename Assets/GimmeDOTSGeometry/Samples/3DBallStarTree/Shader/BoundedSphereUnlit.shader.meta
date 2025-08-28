@@ -1,0 +1,17 @@
+fileFormatVersion: 2
+guid: 6c1d991d70b0e144e833372ea13e475e
+ShaderImporter:
+  externalObjects: {}
+  defaultTextures: []
+  nonModifiableTextures: []
+  preprocessorOverride: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 241774
+  packageName: Gimme DOTS Geometry
+  packageVersion: 2.0.7
+  assetPath: Assets/GimmeDOTSGeometry/Samples/3DBallStarTree/Shader/BoundedSphereUnlit.shader
+  uploadId: 738471

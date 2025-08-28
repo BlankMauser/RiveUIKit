@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 01d0f6972cc582e4c9ead81f52cb3840
+TextScriptImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 221317
+  packageName: OneJS
+  packageVersion: 2.2.5
+  assetPath: Assets/Singtaa/OneJS/Puerts/Editor/Resources/puerts/xil2cpp/TDataTrans.h.txt
+  uploadId: 779887

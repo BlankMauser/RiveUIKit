@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: eeaf02c7a5ee01744af0cfe3df3a85a0
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 241774
+  packageName: Gimme DOTS Geometry
+  packageVersion: 2.0.7
+  assetPath: Assets/GimmeDOTSGeometry/Samples/QuadtreeMovementTest/Prefabs/Point.prefab
+  uploadId: 738471

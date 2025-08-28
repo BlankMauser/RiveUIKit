@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 2a425e8be2d087343bb754403617931e
+TextScriptImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 221317
+  packageName: OneJS
+  packageVersion: 2.2.5
+  assetPath: Assets/Singtaa/OneJS/Misc Assets/Scripting Assets/gitignore.txt
+  uploadId: 779887

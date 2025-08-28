@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: b480a4978690a9f47b030f9ae861e2af
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 241774
+  packageName: Gimme DOTS Geometry
+  packageVersion: 2.0.7
+  assetPath: Assets/GimmeDOTSGeometry/Samples/ConvexHull/Prefabs/PointTrailing.prefab
+  uploadId: 738471

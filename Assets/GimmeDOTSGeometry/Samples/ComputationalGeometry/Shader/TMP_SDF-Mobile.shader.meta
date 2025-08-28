@@ -1,0 +1,16 @@
+fileFormatVersion: 2
+guid: 964809f6ad3e49848a5dc6d89bdf39aa
+ShaderImporter:
+  externalObjects: {}
+  defaultTextures: []
+  nonModifiableTextures: []
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 241774
+  packageName: Gimme DOTS Geometry
+  packageVersion: 2.0.7
+  assetPath: Assets/GimmeDOTSGeometry/Samples/ComputationalGeometry/Shader/TMP_SDF-Mobile.shader
+  uploadId: 738471

@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: bbfb98141a7cffc468a7feac763b04e0
+PackageManifestImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 221317
+  packageName: OneJS
+  packageVersion: 2.2.5
+  assetPath: Assets/Singtaa/OneJS/Puerts.WebGL/package.json
+  uploadId: 779887

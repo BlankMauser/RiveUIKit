@@ -1,0 +1,18 @@
+fileFormatVersion: 2
+guid: 39a7856a879c8a24995f1c5835f7406f
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences: []
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 241774
+  packageName: Gimme DOTS Geometry
+  packageVersion: 2.0.7
+  assetPath: Assets/GimmeDOTSGeometry/Scripts/Tests/Runtime/Visualizations/DelaunayStepperEditor.cs
+  uploadId: 738471

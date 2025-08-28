@@ -1,0 +1,10 @@
+﻿fileFormatVersion: 2
+guid: af2bd2e766ea4119a1a68dcbfb4e76c0
+timeCreated: 1732861958
+AssetOrigin:
+  serializedVersion: 1
+  productId: 221317
+  packageName: OneJS
+  packageVersion: 2.2.5
+  assetPath: Assets/Singtaa/OneJS/Runtime/Engine/Misc/StaticCoroutine.cs
+  uploadId: 779887

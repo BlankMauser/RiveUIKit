@@ -1,0 +1,18 @@
+fileFormatVersion: 2
+guid: d50f0f228edcb4343940f2a7ccc3f0e7
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences: []
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 241774
+  packageName: Gimme DOTS Geometry
+  packageVersion: 2.0.7
+  assetPath: Assets/GimmeDOTSGeometry/Scripts/Runtime/GeometryAlgorithms/HullAlgorithmJobs.cs
+  uploadId: 738471

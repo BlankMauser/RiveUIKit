@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 517f91193d302f345b692f2c2ac2ec7d
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 2100000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 241774
+  packageName: Gimme DOTS Geometry
+  packageVersion: 2.0.7
+  assetPath: Assets/GimmeDOTSGeometry/Samples/ConcaveHull/Materials/ClearPointMaterial.mat
+  uploadId: 738471

@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 41f126a64687b1842950b8764526cb39
+DefaultImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 241774
+  packageName: Gimme DOTS Geometry
+  packageVersion: 2.0.7
+  assetPath: Assets/GimmeDOTSGeometry/Samples/OctreeMovementTest/OctreeMovementTest.unity
+  uploadId: 738471

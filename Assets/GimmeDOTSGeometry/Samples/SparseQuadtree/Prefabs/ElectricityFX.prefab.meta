@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 7f2e31396e8a69a46b4ed98d01d70c5d
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 241774
+  packageName: Gimme DOTS Geometry
+  packageVersion: 2.0.7
+  assetPath: Assets/GimmeDOTSGeometry/Samples/SparseQuadtree/Prefabs/ElectricityFX.prefab
+  uploadId: 738471

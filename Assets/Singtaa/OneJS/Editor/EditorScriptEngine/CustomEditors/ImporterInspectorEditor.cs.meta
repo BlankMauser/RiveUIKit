@@ -1,0 +1,10 @@
+﻿fileFormatVersion: 2
+guid: 84986546a130454d8a7fe97a2b7bf601
+timeCreated: 1740393089
+AssetOrigin:
+  serializedVersion: 1
+  productId: 221317
+  packageName: OneJS
+  packageVersion: 2.2.5
+  assetPath: Assets/Singtaa/OneJS/Editor/EditorScriptEngine/CustomEditors/ImporterInspectorEditor.cs
+  uploadId: 779887

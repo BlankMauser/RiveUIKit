@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: f51fa93d9d7b4884e94c7732b3912302
+DefaultImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 241774
+  packageName: Gimme DOTS Geometry
+  packageVersion: 2.0.7
+  assetPath: Assets/GimmeDOTSGeometry/Samples/AllRadiusQuery3D/AllRadiusQuery3D.unity
+  uploadId: 738471

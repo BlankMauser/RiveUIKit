@@ -1,0 +1,18 @@
+fileFormatVersion: 2
+guid: b9297e8a4c73a1f4d876c176af4a7cc6
+ScriptedImporter:
+  internalIDToNameTable: []
+  externalObjects: {}
+  serializedVersion: 2
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+  script: {fileID: 12385, guid: 0000000000000000e000000000000000, type: 0}
+  disableValidation: 0
+AssetOrigin:
+  serializedVersion: 1
+  productId: 221317
+  packageName: OneJS
+  packageVersion: 2.2.5
+  assetPath: Assets/Singtaa/OneJS/Editor/EditorScriptEngine/Stylesheets/InspectorUSS.uss
+  uploadId: 779887

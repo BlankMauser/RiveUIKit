@@ -1,0 +1,10 @@
+﻿fileFormatVersion: 2
+guid: 9dca899865dd4b3cb33863d9a5113b12
+timeCreated: 1734428191
+AssetOrigin:
+  serializedVersion: 1
+  productId: 221317
+  packageName: OneJS
+  packageVersion: 2.2.5
+  assetPath: Assets/Singtaa/OneJS/Editor/EditorScriptEngine/DataStruct/WeakSet.cs
+  uploadId: 779887

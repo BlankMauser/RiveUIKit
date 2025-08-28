@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: bd47a1ea6c8ad3f4fb212988cfea68e4
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 241774
+  packageName: Gimme DOTS Geometry
+  packageVersion: 2.0.7
+  assetPath: Assets/GimmeDOTSGeometry/Samples/SparseOctree/Materials/OctreeBoundary.mat
+  uploadId: 738471

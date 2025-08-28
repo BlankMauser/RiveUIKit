@@ -1,0 +1,18 @@
+fileFormatVersion: 2
+guid: 04e2f3420472fd043b24b35153205f3d
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences: []
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 241774
+  packageName: Gimme DOTS Geometry
+  packageVersion: 2.0.7
+  assetPath: Assets/GimmeDOTSGeometry/Samples/LineIntersection/Scripts/LineIntersectionSystemGUI.cs
+  uploadId: 738471

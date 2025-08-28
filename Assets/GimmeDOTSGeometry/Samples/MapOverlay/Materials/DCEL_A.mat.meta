@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: b3fa473231aed0a4bafbae1e0a4ca012
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 2100000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 241774
+  packageName: Gimme DOTS Geometry
+  packageVersion: 2.0.7
+  assetPath: Assets/GimmeDOTSGeometry/Samples/MapOverlay/Materials/DCEL_A.mat
+  uploadId: 738471

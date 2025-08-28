@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 468567daad1781a4c9675d97a71d4170
+DefaultImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 241774
+  packageName: Gimme DOTS Geometry
+  packageVersion: 2.0.7
+  assetPath: Assets/GimmeDOTSGeometry/Samples/LineIntersection/LineIntersection.unity
+  uploadId: 738471

@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: f0bb311dca3b1354e81238649a34c541
+DefaultImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 241774
+  packageName: Gimme DOTS Geometry
+  packageVersion: 2.0.7
+  assetPath: Assets/GimmeDOTSGeometry/Samples/NonSimplePolygonTriangulation/KochSnowflakeWithHole.unity
+  uploadId: 738471

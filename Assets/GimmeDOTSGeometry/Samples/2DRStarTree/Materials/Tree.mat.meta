@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 94c2b7f53da29a949abd1d04ba0de2da
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 241774
+  packageName: Gimme DOTS Geometry
+  packageVersion: 2.0.7
+  assetPath: Assets/GimmeDOTSGeometry/Samples/2DRStarTree/Materials/Tree.mat
+  uploadId: 738471

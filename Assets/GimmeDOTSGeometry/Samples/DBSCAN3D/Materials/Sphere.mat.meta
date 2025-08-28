@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 0acf89bc4fa856f43a744a410e19b596
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 241774
+  packageName: Gimme DOTS Geometry
+  packageVersion: 2.0.7
+  assetPath: Assets/GimmeDOTSGeometry/Samples/DBSCAN3D/Materials/Sphere.mat
+  uploadId: 738471

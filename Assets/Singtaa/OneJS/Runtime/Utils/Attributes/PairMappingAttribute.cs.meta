@@ -1,0 +1,10 @@
+﻿fileFormatVersion: 2
+guid: 656ac30311f946aea203e324f4c9b8a9
+timeCreated: 1650259512
+AssetOrigin:
+  serializedVersion: 1
+  productId: 221317
+  packageName: OneJS
+  packageVersion: 2.2.5
+  assetPath: Assets/Singtaa/OneJS/Runtime/Utils/Attributes/PairMappingAttribute.cs
+  uploadId: 779887

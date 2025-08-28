@@ -1,0 +1,10 @@
+﻿fileFormatVersion: 2
+guid: e54378879b7b480ea585b9f3640156e1
+timeCreated: 1726309738
+AssetOrigin:
+  serializedVersion: 1
+  productId: 221317
+  packageName: OneJS
+  packageVersion: 2.2.5
+  assetPath: Assets/Singtaa/OneJS/Runtime/Utils/Conversions/FloatConvUtil.cs
+  uploadId: 779887

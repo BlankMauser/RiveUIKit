@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 0adb308de93e11e4c89ae4a329ce2e3a
+AssemblyDefinitionImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 221317
+  packageName: OneJS
+  packageVersion: 2.2.5
+  assetPath: Assets/Singtaa/OneJS/Tests/WorkflowTests/OneJS.WorkflowTests.asmdef
+  uploadId: 779887

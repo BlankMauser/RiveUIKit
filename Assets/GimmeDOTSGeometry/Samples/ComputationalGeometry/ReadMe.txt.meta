@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 21d1eb0a8989da14eb74f6eb8d83ede0
+TextScriptImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 241774
+  packageName: Gimme DOTS Geometry
+  packageVersion: 2.0.7
+  assetPath: Assets/GimmeDOTSGeometry/Samples/ComputationalGeometry/ReadMe.txt
+  uploadId: 738471

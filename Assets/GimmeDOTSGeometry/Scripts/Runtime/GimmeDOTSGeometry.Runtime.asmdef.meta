@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 1e6c8715625cc5841860843da8951b51
+AssemblyDefinitionImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 241774
+  packageName: Gimme DOTS Geometry
+  packageVersion: 2.0.7
+  assetPath: Assets/GimmeDOTSGeometry/Scripts/Runtime/GimmeDOTSGeometry.Runtime.asmdef
+  uploadId: 738471

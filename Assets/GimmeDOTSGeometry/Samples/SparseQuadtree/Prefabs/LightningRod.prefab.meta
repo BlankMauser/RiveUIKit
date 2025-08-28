@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: e21303c9e8758a849bd72cfe8a7e3fa7
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 241774
+  packageName: Gimme DOTS Geometry
+  packageVersion: 2.0.7
+  assetPath: Assets/GimmeDOTSGeometry/Samples/SparseQuadtree/Prefabs/LightningRod.prefab
+  uploadId: 738471

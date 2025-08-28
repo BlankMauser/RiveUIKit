@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: b181bd048b43f5a4cb876f704b8f39bb
+TextScriptImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 221317
+  packageName: OneJS
+  packageVersion: 2.2.5
+  assetPath: Assets/Singtaa/OneJS/Misc Assets/Scripting Assets/tsconfig.json.txt
+  uploadId: 779887

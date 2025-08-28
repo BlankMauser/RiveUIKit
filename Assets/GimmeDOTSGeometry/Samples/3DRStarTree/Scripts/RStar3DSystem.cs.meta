@@ -1,0 +1,18 @@
+fileFormatVersion: 2
+guid: 29ff1b16d3c5d91489c279b726848167
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences: []
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 241774
+  packageName: Gimme DOTS Geometry
+  packageVersion: 2.0.7
+  assetPath: Assets/GimmeDOTSGeometry/Samples/3DRStarTree/Scripts/RStar3DSystem.cs
+  uploadId: 738471

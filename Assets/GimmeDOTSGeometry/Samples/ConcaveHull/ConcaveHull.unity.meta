@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 81378fe03e7211f449651df103d8ea2f
+DefaultImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 241774
+  packageName: Gimme DOTS Geometry
+  packageVersion: 2.0.7
+  assetPath: Assets/GimmeDOTSGeometry/Samples/ConcaveHull/ConcaveHull.unity
+  uploadId: 738471

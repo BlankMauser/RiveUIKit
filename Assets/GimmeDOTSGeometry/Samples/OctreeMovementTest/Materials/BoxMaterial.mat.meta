@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: d0408ac2b76696346a8bea2faadf28ea
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 2100000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 241774
+  packageName: Gimme DOTS Geometry
+  packageVersion: 2.0.7
+  assetPath: Assets/GimmeDOTSGeometry/Samples/OctreeMovementTest/Materials/BoxMaterial.mat
+  uploadId: 738471

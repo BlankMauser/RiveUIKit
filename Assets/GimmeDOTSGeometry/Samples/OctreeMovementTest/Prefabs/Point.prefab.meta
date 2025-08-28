@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 307ead2c9fa39094791fb711be86477c
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 241774
+  packageName: Gimme DOTS Geometry
+  packageVersion: 2.0.7
+  assetPath: Assets/GimmeDOTSGeometry/Samples/OctreeMovementTest/Prefabs/Point.prefab
+  uploadId: 738471

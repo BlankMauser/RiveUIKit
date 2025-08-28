@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: e8775f8e74896b04096208675dfa5429
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 2100000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 241774
+  packageName: Gimme DOTS Geometry
+  packageVersion: 2.0.7
+  assetPath: Assets/GimmeDOTSGeometry/Samples/LineIntersection/Materials/LineMaterial.mat
+  uploadId: 738471

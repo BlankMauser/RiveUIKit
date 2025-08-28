@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 916d1f74b84c0b54e897324e9b577701
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 2100000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 241774
+  packageName: Gimme DOTS Geometry
+  packageVersion: 2.0.7
+  assetPath: Assets/GimmeDOTSGeometry/Samples/2DKDTree/Materials/Polygon.mat
+  uploadId: 738471

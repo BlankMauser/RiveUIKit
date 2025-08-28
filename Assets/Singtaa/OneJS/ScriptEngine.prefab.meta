@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: f99b6aec6fc021f4c9572906776c6555
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 221317
+  packageName: OneJS
+  packageVersion: 2.2.5
+  assetPath: Assets/Singtaa/OneJS/ScriptEngine.prefab
+  uploadId: 779887

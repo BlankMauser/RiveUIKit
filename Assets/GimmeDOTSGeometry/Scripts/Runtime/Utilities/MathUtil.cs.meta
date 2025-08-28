@@ -1,0 +1,18 @@
+fileFormatVersion: 2
+guid: 24fd28e1a18a3d94c81f5bd51c5ce842
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences: []
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 241774
+  packageName: Gimme DOTS Geometry
+  packageVersion: 2.0.7
+  assetPath: Assets/GimmeDOTSGeometry/Scripts/Runtime/Utilities/MathUtil.cs
+  uploadId: 738471

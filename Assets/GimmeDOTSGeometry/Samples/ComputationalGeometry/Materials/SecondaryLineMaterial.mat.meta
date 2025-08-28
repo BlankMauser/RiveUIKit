@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: a12983f8ebdb15148b7bad9af1913ea3
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 2100000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 241774
+  packageName: Gimme DOTS Geometry
+  packageVersion: 2.0.7
+  assetPath: Assets/GimmeDOTSGeometry/Samples/ComputationalGeometry/Materials/SecondaryLineMaterial.mat
+  uploadId: 738471

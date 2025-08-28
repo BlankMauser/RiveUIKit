@@ -1,0 +1,10 @@
+fileFormatVersion: 2
+guid: 172c04f193984d3b8a4d7f62f44654ca
+timeCreated: 1719024994
+AssetOrigin:
+  serializedVersion: 1
+  productId: 221317
+  packageName: OneJS
+  packageVersion: 2.2.5
+  assetPath: Assets/Singtaa/OneJS/Runtime/Utils/Event/GenericDelegateWrapper.cs
+  uploadId: 779887

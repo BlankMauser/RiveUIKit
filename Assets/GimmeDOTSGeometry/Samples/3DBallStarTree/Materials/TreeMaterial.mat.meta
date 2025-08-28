@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 299f317a8eecaa846abf25132c9a9b1f
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 2100000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 241774
+  packageName: Gimme DOTS Geometry
+  packageVersion: 2.0.7
+  assetPath: Assets/GimmeDOTSGeometry/Samples/3DBallStarTree/Materials/TreeMaterial.mat
+  uploadId: 738471

@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: c297645cbcae03944812c1a7554f3157
+TextScriptImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 221317
+  packageName: OneJS
+  packageVersion: 2.2.5
+  assetPath: Assets/Singtaa/OneJS/Samples/sample-package.json.txt
+  uploadId: 779887

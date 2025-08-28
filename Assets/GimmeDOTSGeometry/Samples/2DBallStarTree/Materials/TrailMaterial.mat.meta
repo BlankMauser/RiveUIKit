@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 0bd372098738d2c4bac8b6ca1a0d5497
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 241774
+  packageName: Gimme DOTS Geometry
+  packageVersion: 2.0.7
+  assetPath: Assets/GimmeDOTSGeometry/Samples/2DBallStarTree/Materials/TrailMaterial.mat
+  uploadId: 738471

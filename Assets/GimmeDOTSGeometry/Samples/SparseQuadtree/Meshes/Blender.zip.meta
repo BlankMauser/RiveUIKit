@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 835e86291dfcb18439afb3cdc8f110a7
+DefaultImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 241774
+  packageName: Gimme DOTS Geometry
+  packageVersion: 2.0.7
+  assetPath: Assets/GimmeDOTSGeometry/Samples/SparseQuadtree/Meshes/Blender.zip
+  uploadId: 738471

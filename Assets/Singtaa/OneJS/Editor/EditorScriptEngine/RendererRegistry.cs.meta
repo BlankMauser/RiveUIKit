@@ -1,0 +1,10 @@
+﻿fileFormatVersion: 2
+guid: a4120f7f97344d05bc2ada49c0e2a0d2
+timeCreated: 1734423311
+AssetOrigin:
+  serializedVersion: 1
+  productId: 221317
+  packageName: OneJS
+  packageVersion: 2.2.5
+  assetPath: Assets/Singtaa/OneJS/Editor/EditorScriptEngine/RendererRegistry.cs
+  uploadId: 779887

@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 66e884ba87c210d45b1b983c64270c04
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 241774
+  packageName: Gimme DOTS Geometry
+  packageVersion: 2.0.7
+  assetPath: Assets/GimmeDOTSGeometry/Samples/Voronoi/Prefabs/Spaceship.prefab
+  uploadId: 738471

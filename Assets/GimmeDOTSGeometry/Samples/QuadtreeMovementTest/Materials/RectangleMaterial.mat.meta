@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 00c06b787dedf0f4aa3d1ca58c0f31a1
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 2100000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 241774
+  packageName: Gimme DOTS Geometry
+  packageVersion: 2.0.7
+  assetPath: Assets/GimmeDOTSGeometry/Samples/QuadtreeMovementTest/Materials/RectangleMaterial.mat
+  uploadId: 738471

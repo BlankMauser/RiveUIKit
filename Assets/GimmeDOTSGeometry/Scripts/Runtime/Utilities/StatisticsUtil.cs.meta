@@ -1,0 +1,18 @@
+fileFormatVersion: 2
+guid: 1da4c1fdadea84b4cb6c8b28abcbe74c
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences: []
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 241774
+  packageName: Gimme DOTS Geometry
+  packageVersion: 2.0.7
+  assetPath: Assets/GimmeDOTSGeometry/Scripts/Runtime/Utilities/StatisticsUtil.cs
+  uploadId: 738471

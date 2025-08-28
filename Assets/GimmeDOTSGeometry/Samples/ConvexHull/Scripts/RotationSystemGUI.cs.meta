@@ -1,0 +1,18 @@
+fileFormatVersion: 2
+guid: 3375cf3af00eee444a352a3f7c7af62f
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences: []
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 241774
+  packageName: Gimme DOTS Geometry
+  packageVersion: 2.0.7
+  assetPath: Assets/GimmeDOTSGeometry/Samples/ConvexHull/Scripts/RotationSystemGUI.cs
+  uploadId: 738471

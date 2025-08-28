@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 6fccd4ef6ebd084428612d815d1b9ac1
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 2100000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 241774
+  packageName: Gimme DOTS Geometry
+  packageVersion: 2.0.7
+  assetPath: Assets/GimmeDOTSGeometry/Samples/PointInPolygon/Materials/PolyMaterial.mat
+  uploadId: 738471

@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 41ff0e476ce051748b06b42955f5e914
+DefaultImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 241774
+  packageName: Gimme DOTS Geometry
+  packageVersion: 2.0.7
+  assetPath: Assets/GimmeDOTSGeometry/Samples/PolygonSampling/PolygonSampling.unity
+  uploadId: 738471

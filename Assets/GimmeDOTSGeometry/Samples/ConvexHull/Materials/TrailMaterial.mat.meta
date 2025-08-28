@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: fdbe796f998a1754593d471c491d77bc
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 2100000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 241774
+  packageName: Gimme DOTS Geometry
+  packageVersion: 2.0.7
+  assetPath: Assets/GimmeDOTSGeometry/Samples/ConvexHull/Materials/TrailMaterial.mat
+  uploadId: 738471

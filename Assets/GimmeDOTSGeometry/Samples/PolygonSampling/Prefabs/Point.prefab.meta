@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: ecbf551b310ede442913c5c4e426e67e
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 241774
+  packageName: Gimme DOTS Geometry
+  packageVersion: 2.0.7
+  assetPath: Assets/GimmeDOTSGeometry/Samples/PolygonSampling/Prefabs/Point.prefab
+  uploadId: 738471

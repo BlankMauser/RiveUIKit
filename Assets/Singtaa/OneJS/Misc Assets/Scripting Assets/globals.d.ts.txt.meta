@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: ec88106981a99314298d6741fc9aa9f5
+TextScriptImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 221317
+  packageName: OneJS
+  packageVersion: 2.2.5
+  assetPath: Assets/Singtaa/OneJS/Misc Assets/Scripting Assets/globals.d.ts.txt
+  uploadId: 779887

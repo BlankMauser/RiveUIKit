@@ -1,0 +1,18 @@
+fileFormatVersion: 2
+guid: 4764c2e910c320b459e4a317e75573b8
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences: []
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 241774
+  packageName: Gimme DOTS Geometry
+  packageVersion: 2.0.7
+  assetPath: Assets/GimmeDOTSGeometry/Scripts/Runtime/GeometryAlgorithms/Polygon2DTriangulationJobs.cs
+  uploadId: 738471

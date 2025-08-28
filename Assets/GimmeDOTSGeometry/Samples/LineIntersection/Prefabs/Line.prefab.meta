@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: c88026657db8dbb4ea0c5f3cd19e7f72
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 241774
+  packageName: Gimme DOTS Geometry
+  packageVersion: 2.0.7
+  assetPath: Assets/GimmeDOTSGeometry/Samples/LineIntersection/Prefabs/Line.prefab
+  uploadId: 738471

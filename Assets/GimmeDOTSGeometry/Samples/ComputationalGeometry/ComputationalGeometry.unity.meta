@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 7e3370dbc24d8c24395ad976d5103528
+DefaultImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 241774
+  packageName: Gimme DOTS Geometry
+  packageVersion: 2.0.7
+  assetPath: Assets/GimmeDOTSGeometry/Samples/ComputationalGeometry/ComputationalGeometry.unity
+  uploadId: 738471

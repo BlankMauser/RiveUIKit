@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 17ad6e2af40ab94459cfa674a7133fe5
+DefaultImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 241774
+  packageName: Gimme DOTS Geometry
+  packageVersion: 2.0.7
+  assetPath: Assets/GimmeDOTSGeometry/Samples/3DKDTree/3DKDTree.unity
+  uploadId: 738471

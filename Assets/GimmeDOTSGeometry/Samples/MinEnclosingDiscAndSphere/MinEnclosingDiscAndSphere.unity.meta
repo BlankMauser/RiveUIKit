@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 696deb8cbcfc2db45bb4f0f4870fb1ec
+DefaultImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 241774
+  packageName: Gimme DOTS Geometry
+  packageVersion: 2.0.7
+  assetPath: Assets/GimmeDOTSGeometry/Samples/MinEnclosingDiscAndSphere/MinEnclosingDiscAndSphere.unity
+  uploadId: 738471

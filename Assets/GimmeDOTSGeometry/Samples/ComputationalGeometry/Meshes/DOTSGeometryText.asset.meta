@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 99c3cd68cd715314aa39c8ac91a7f286
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 4300000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 241774
+  packageName: Gimme DOTS Geometry
+  packageVersion: 2.0.7
+  assetPath: Assets/GimmeDOTSGeometry/Samples/ComputationalGeometry/Meshes/DOTSGeometryText.asset
+  uploadId: 738471

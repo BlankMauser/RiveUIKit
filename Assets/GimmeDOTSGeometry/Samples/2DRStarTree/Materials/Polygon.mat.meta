@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 2d567498f612bb44fade2c6c8ef3452c
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 241774
+  packageName: Gimme DOTS Geometry
+  packageVersion: 2.0.7
+  assetPath: Assets/GimmeDOTSGeometry/Samples/2DRStarTree/Materials/Polygon.mat
+  uploadId: 738471

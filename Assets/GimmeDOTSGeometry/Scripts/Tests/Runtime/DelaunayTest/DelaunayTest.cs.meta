@@ -1,0 +1,18 @@
+fileFormatVersion: 2
+guid: 9e9d31e94a166e745bddca1c07a8ceac
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences: []
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 241774
+  packageName: Gimme DOTS Geometry
+  packageVersion: 2.0.7
+  assetPath: Assets/GimmeDOTSGeometry/Scripts/Tests/Runtime/DelaunayTest/DelaunayTest.cs
+  uploadId: 738471

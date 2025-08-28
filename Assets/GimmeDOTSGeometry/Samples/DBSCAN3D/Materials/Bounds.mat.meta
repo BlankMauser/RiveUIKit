@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: d7005c95fab32ed4396dd74960b4a6ad
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 241774
+  packageName: Gimme DOTS Geometry
+  packageVersion: 2.0.7
+  assetPath: Assets/GimmeDOTSGeometry/Samples/DBSCAN3D/Materials/Bounds.mat
+  uploadId: 738471

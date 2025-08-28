@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 42f1987c44069ca44899bbaee39cbdc6
+DefaultImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 241774
+  packageName: Gimme DOTS Geometry
+  packageVersion: 2.0.7
+  assetPath: Assets/GimmeDOTSGeometry/Samples/MeshPrimitives/MeshPrimitives.unity
+  uploadId: 738471

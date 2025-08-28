@@ -1,0 +1,10 @@
+fileFormatVersion: 2
+guid: 4ba054e319364d16a40c702fce14a66c
+timeCreated: 1713570610
+AssetOrigin:
+  serializedVersion: 1
+  productId: 221317
+  packageName: OneJS
+  packageVersion: 2.2.5
+  assetPath: Assets/Singtaa/OneJS/Editor/EngineEditors/RunnerEditor.cs
+  uploadId: 779887

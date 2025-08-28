@@ -1,0 +1,18 @@
+fileFormatVersion: 2
+guid: a256358dc34a2094e90f7f1a1cb8c4d4
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences: []
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 241774
+  packageName: Gimme DOTS Geometry
+  packageVersion: 2.0.7
+  assetPath: Assets/GimmeDOTSGeometry/Samples/AllRadiusQuery2D/Scripts/AllRadiusQuerySystem.cs
+  uploadId: 738471

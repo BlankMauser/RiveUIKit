@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 6970c404e386b254390bdc75d4347a5f
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 2100000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 241774
+  packageName: Gimme DOTS Geometry
+  packageVersion: 2.0.7
+  assetPath: Assets/GimmeDOTSGeometry/Samples/MeshSlicing/Materials/Melon.mat
+  uploadId: 738471

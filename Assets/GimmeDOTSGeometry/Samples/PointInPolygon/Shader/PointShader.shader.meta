@@ -1,0 +1,17 @@
+fileFormatVersion: 2
+guid: cc4ced358f3bb1c4fbeebff1f175e4a8
+ShaderImporter:
+  externalObjects: {}
+  defaultTextures: []
+  nonModifiableTextures: []
+  preprocessorOverride: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 241774
+  packageName: Gimme DOTS Geometry
+  packageVersion: 2.0.7
+  assetPath: Assets/GimmeDOTSGeometry/Samples/PointInPolygon/Shader/PointShader.shader
+  uploadId: 738471

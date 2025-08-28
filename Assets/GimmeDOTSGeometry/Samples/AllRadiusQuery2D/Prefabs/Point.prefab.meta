@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: fab7ecaa78a77ad4d9ed0ba03db40f51
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 241774
+  packageName: Gimme DOTS Geometry
+  packageVersion: 2.0.7
+  assetPath: Assets/GimmeDOTSGeometry/Samples/AllRadiusQuery2D/Prefabs/Point.prefab
+  uploadId: 738471

@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: afc388add8d6a564485351e8f78196f0
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 2100000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 241774
+  packageName: Gimme DOTS Geometry
+  packageVersion: 2.0.7
+  assetPath: Assets/GimmeDOTSGeometry/Samples/Delaunay/Materials/Triangle.mat
+  uploadId: 738471

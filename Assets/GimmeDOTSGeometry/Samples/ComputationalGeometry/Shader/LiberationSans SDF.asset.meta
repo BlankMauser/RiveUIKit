@@ -1,0 +1,16 @@
+fileFormatVersion: 2
+guid: 5a3c4139345c456419fc610ec5d79546
+timeCreated: 1484171803
+licenseType: Store
+NativeFormatImporter:
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 241774
+  packageName: Gimme DOTS Geometry
+  packageVersion: 2.0.7
+  assetPath: Assets/GimmeDOTSGeometry/Samples/ComputationalGeometry/Shader/LiberationSans
+    SDF.asset
+  uploadId: 738471

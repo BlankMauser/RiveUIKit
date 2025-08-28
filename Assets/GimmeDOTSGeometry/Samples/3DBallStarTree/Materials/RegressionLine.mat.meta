@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 037c4fb8be7bf8b42a1f832e34797235
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 241774
+  packageName: Gimme DOTS Geometry
+  packageVersion: 2.0.7
+  assetPath: Assets/GimmeDOTSGeometry/Samples/3DBallStarTree/Materials/RegressionLine.mat
+  uploadId: 738471

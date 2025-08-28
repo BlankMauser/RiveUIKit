@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 8cb25eb8eed5a38458c90d59d9fa03f3
+DefaultImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 241774
+  packageName: Gimme DOTS Geometry
+  packageVersion: 2.0.7
+  assetPath: Assets/GimmeDOTSGeometry/Samples/MapOverlay/MapOverlay.unity
+  uploadId: 738471

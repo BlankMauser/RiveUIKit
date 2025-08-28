@@ -1,0 +1,17 @@
+fileFormatVersion: 2
+guid: e4af1c8ff4cacd64d85366d492afc9ad
+ShaderImporter:
+  externalObjects: {}
+  defaultTextures: []
+  nonModifiableTextures: []
+  preprocessorOverride: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 241774
+  packageName: Gimme DOTS Geometry
+  packageVersion: 2.0.7
+  assetPath: Assets/GimmeDOTSGeometry/Samples/MinEnclosingDiscAndSphere/Shader/MinRing.shader
+  uploadId: 738471

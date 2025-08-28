@@ -1,0 +1,16 @@
+fileFormatVersion: 2
+guid: 93c2daa209d48374db1a52eac256162c
+ShaderImporter:
+  externalObjects: {}
+  defaultTextures: []
+  nonModifiableTextures: []
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 241774
+  packageName: Gimme DOTS Geometry
+  packageVersion: 2.0.7
+  assetPath: Assets/GimmeDOTSGeometry/Samples/ComputationalGeometry/Shader/TMPro_Properties.cginc
+  uploadId: 738471

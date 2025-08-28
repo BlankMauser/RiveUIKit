@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: b3088c8bcdfd60044a6cad8c5756fa20
+DefaultImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 241774
+  packageName: Gimme DOTS Geometry
+  packageVersion: 2.0.7
+  assetPath: Assets/GimmeDOTSGeometry/Samples/PolygonTriangulation/KochSnowflake.unity
+  uploadId: 738471

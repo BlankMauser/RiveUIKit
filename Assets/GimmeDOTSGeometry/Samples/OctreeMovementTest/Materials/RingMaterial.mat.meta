@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 3df768691f7ab1c46a8ed05209d5d8f2
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 2100000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 241774
+  packageName: Gimme DOTS Geometry
+  packageVersion: 2.0.7
+  assetPath: Assets/GimmeDOTSGeometry/Samples/OctreeMovementTest/Materials/RingMaterial.mat
+  uploadId: 738471

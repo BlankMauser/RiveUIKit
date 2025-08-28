@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: c3c1fec37b855164abbe621a99be591c
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 241774
+  packageName: Gimme DOTS Geometry
+  packageVersion: 2.0.7
+  assetPath: Assets/GimmeDOTSGeometry/Samples/ComputationalGeometry/Prefabs/GimmeText.prefab
+  uploadId: 738471

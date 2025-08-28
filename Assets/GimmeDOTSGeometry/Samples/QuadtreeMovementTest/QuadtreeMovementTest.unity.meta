@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: cb99762e2b4075f48b6d97379911dd42
+DefaultImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 241774
+  packageName: Gimme DOTS Geometry
+  packageVersion: 2.0.7
+  assetPath: Assets/GimmeDOTSGeometry/Samples/QuadtreeMovementTest/QuadtreeMovementTest.unity
+  uploadId: 738471

@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 339482cca98aa5e45b5e87efe021ca8b
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 241774
+  packageName: Gimme DOTS Geometry
+  packageVersion: 2.0.7
+  assetPath: Assets/GimmeDOTSGeometry/Samples/SparseOctree/Prefabs/Diamond.prefab
+  uploadId: 738471

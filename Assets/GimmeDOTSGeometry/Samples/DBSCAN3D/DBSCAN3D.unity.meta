@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: bc90e4afe1ba74f41849ecba7aedec57
+DefaultImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 241774
+  packageName: Gimme DOTS Geometry
+  packageVersion: 2.0.7
+  assetPath: Assets/GimmeDOTSGeometry/Samples/DBSCAN3D/DBSCAN3D.unity
+  uploadId: 738471

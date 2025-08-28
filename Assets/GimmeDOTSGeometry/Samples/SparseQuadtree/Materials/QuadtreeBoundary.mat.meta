@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 82d5c6a2996a1a94e9f8b350d38bc86f
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 2100000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 241774
+  packageName: Gimme DOTS Geometry
+  packageVersion: 2.0.7
+  assetPath: Assets/GimmeDOTSGeometry/Samples/SparseQuadtree/Materials/QuadtreeBoundary.mat
+  uploadId: 738471

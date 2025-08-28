@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 3035610bcd8730945a0f95dd10e4b921
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 241774
+  packageName: Gimme DOTS Geometry
+  packageVersion: 2.0.7
+  assetPath: Assets/GimmeDOTSGeometry/Samples/MinEnclosingDiscAndSphere/Materials/TrailMaterial.mat
+  uploadId: 738471

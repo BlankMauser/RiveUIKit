@@ -1,0 +1,10 @@
+﻿fileFormatVersion: 2
+guid: 8df1667de0384a33897234e12e07abd9
+timeCreated: 1741756735
+AssetOrigin:
+  serializedVersion: 1
+  productId: 221317
+  packageName: OneJS
+  packageVersion: 2.2.5
+  assetPath: Assets/Singtaa/OneJS/Editor/EditorScriptEngine/CustomEditors/ScratchpadWindow.cs
+  uploadId: 779887

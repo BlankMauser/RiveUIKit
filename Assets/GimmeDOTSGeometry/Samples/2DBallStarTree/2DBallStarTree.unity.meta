@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 64c818241157328498f9d30cd1c79470
+DefaultImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 241774
+  packageName: Gimme DOTS Geometry
+  packageVersion: 2.0.7
+  assetPath: Assets/GimmeDOTSGeometry/Samples/2DBallStarTree/2DBallStarTree.unity
+  uploadId: 738471

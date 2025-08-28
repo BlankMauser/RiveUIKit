@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 945a317b5cb643646a776e294880cbe1
+DefaultImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 241774
+  packageName: Gimme DOTS Geometry
+  packageVersion: 2.0.7
+  assetPath: Assets/GimmeDOTSGeometry/Samples/Voronoi/Voronoi.unity
+  uploadId: 738471

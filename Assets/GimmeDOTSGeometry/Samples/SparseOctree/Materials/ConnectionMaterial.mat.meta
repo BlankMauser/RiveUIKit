@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 93e51ec28c23a7a4694af082f37df2a9
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 2100000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 241774
+  packageName: Gimme DOTS Geometry
+  packageVersion: 2.0.7
+  assetPath: Assets/GimmeDOTSGeometry/Samples/SparseOctree/Materials/ConnectionMaterial.mat
+  uploadId: 738471

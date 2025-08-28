@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: ec41bd9d9b5439a41bda32cb731d9aa9
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 241774
+  packageName: Gimme DOTS Geometry
+  packageVersion: 2.0.7
+  assetPath: Assets/GimmeDOTSGeometry/Samples/ConcaveHull/Prefabs/Point.prefab
+  uploadId: 738471

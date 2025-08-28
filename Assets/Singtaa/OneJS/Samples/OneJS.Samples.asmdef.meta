@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: ad7c6bed6d356a749978acaac285ef50
+AssemblyDefinitionImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 221317
+  packageName: OneJS
+  packageVersion: 2.2.5
+  assetPath: Assets/Singtaa/OneJS/Samples/OneJS.Samples.asmdef
+  uploadId: 779887

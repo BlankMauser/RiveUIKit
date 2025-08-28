@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 85d1179b343dcbc4596bf39a45a4ec83
+DefaultImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 241774
+  packageName: Gimme DOTS Geometry
+  packageVersion: 2.0.7
+  assetPath: Assets/GimmeDOTSGeometry/Samples/ComputationalGeometry/Meshes/Blender.zip
+  uploadId: 738471

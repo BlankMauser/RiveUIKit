@@ -1,0 +1,10 @@
+fileFormatVersion: 2
+guid: f69ac593a36c49ed9b3c477ca2571ed2
+timeCreated: 1710708901
+AssetOrigin:
+  serializedVersion: 1
+  productId: 221317
+  packageName: OneJS
+  packageVersion: 2.2.5
+  assetPath: Assets/Singtaa/OneJS/Runtime/Engine/IScriptEngine.cs
+  uploadId: 779887

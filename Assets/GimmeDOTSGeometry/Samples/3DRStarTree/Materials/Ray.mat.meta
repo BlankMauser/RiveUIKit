@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 7657f9e9fcf489c459f6b172852a3387
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 241774
+  packageName: Gimme DOTS Geometry
+  packageVersion: 2.0.7
+  assetPath: Assets/GimmeDOTSGeometry/Samples/3DRStarTree/Materials/Ray.mat
+  uploadId: 738471

@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 2348be4d4ed8d994e843234d1cd0173f
+DefaultImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 241774
+  packageName: Gimme DOTS Geometry
+  packageVersion: 2.0.7
+  assetPath: Assets/GimmeDOTSGeometry/Samples/SparseOctree/SparseOctree.unity
+  uploadId: 738471

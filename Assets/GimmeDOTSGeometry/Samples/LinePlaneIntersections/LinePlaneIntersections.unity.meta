@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 3c8a69c7179e399429d4e35a348f983d
+DefaultImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 241774
+  packageName: Gimme DOTS Geometry
+  packageVersion: 2.0.7
+  assetPath: Assets/GimmeDOTSGeometry/Samples/LinePlaneIntersections/LinePlaneIntersections.unity
+  uploadId: 738471

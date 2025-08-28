@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 7edbdcea32a92de4fb900471ce6355b2
+DefaultImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 241774
+  packageName: Gimme DOTS Geometry
+  packageVersion: 2.0.7
+  assetPath: Assets/GimmeDOTSGeometry/Samples/3DRStarTree/3DRStarTree.unity
+  uploadId: 738471

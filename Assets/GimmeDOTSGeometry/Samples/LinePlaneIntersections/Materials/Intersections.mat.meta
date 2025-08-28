@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 411dbed6f8a78d743a7eb4a0211ae79d
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 2100000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 241774
+  packageName: Gimme DOTS Geometry
+  packageVersion: 2.0.7
+  assetPath: Assets/GimmeDOTSGeometry/Samples/LinePlaneIntersections/Materials/Intersections.mat
+  uploadId: 738471

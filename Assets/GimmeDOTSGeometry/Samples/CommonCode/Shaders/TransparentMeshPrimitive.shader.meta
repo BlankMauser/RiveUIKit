@@ -1,0 +1,17 @@
+fileFormatVersion: 2
+guid: 7093bed904b853e49b6e00b294eb880f
+ShaderImporter:
+  externalObjects: {}
+  defaultTextures: []
+  nonModifiableTextures: []
+  preprocessorOverride: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 241774
+  packageName: Gimme DOTS Geometry
+  packageVersion: 2.0.7
+  assetPath: Assets/GimmeDOTSGeometry/Samples/CommonCode/Shaders/TransparentMeshPrimitive.shader
+  uploadId: 738471

@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 03bb42028d21ad1479de396a1c826adb
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 241774
+  packageName: Gimme DOTS Geometry
+  packageVersion: 2.0.7
+  assetPath: Assets/GimmeDOTSGeometry/Samples/DBSCAN2D/Materials/Ring.mat
+  uploadId: 738471

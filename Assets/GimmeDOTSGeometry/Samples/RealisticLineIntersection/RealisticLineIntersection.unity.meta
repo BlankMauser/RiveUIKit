@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: e4325ed19538fbc4897403d791fe9adc
+DefaultImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 241774
+  packageName: Gimme DOTS Geometry
+  packageVersion: 2.0.7
+  assetPath: Assets/GimmeDOTSGeometry/Samples/RealisticLineIntersection/RealisticLineIntersection.unity
+  uploadId: 738471

@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: ae27f8fedf075cf4b96870c44b57403c
+DefaultImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 241774
+  packageName: Gimme DOTS Geometry
+  packageVersion: 2.0.7
+  assetPath: Assets/GimmeDOTSGeometry/Samples/MeshSlicing/MeshSlicing.unity
+  uploadId: 738471

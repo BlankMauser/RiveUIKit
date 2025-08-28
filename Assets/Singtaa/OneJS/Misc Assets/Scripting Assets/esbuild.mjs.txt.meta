@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: d3ba9816c3810c74198392e1c5ca8a56
+TextScriptImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 221317
+  packageName: OneJS
+  packageVersion: 2.2.5
+  assetPath: Assets/Singtaa/OneJS/Misc Assets/Scripting Assets/esbuild.mjs.txt
+  uploadId: 779887

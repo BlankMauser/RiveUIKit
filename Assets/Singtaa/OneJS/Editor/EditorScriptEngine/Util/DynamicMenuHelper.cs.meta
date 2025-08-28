@@ -1,0 +1,10 @@
+﻿fileFormatVersion: 2
+guid: 49978ef65c8f4f86b33af5446303a2e5
+timeCreated: 1729726225
+AssetOrigin:
+  serializedVersion: 1
+  productId: 221317
+  packageName: OneJS
+  packageVersion: 2.2.5
+  assetPath: Assets/Singtaa/OneJS/Editor/EditorScriptEngine/Util/DynamicMenuHelper.cs
+  uploadId: 779887

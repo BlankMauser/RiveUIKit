@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: c98b8fd8a15b58b419e9b629a0df97c1
+TextScriptImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 221317
+  packageName: OneJS
+  packageVersion: 2.2.5
+  assetPath: Assets/Singtaa/OneJS/Misc Assets/Scripting Assets/tailwind.config.js.txt
+  uploadId: 779887

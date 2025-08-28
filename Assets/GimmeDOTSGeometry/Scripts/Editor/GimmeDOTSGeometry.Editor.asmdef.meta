@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 69fb4b5df1b1de64c89897f83ebc9235
+AssemblyDefinitionImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 241774
+  packageName: Gimme DOTS Geometry
+  packageVersion: 2.0.7
+  assetPath: Assets/GimmeDOTSGeometry/Scripts/Editor/GimmeDOTSGeometry.Editor.asmdef
+  uploadId: 738471

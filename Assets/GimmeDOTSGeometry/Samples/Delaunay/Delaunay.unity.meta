@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 7bc0efa082cd4104892f1b746432d2b1
+DefaultImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 241774
+  packageName: Gimme DOTS Geometry
+  packageVersion: 2.0.7
+  assetPath: Assets/GimmeDOTSGeometry/Samples/Delaunay/Delaunay.unity
+  uploadId: 738471

@@ -1,0 +1,10 @@
+fileFormatVersion: 2
+guid: 50a537c118b7436da824b995b17cfd08
+timeCreated: 1713565477
+AssetOrigin:
+  serializedVersion: 1
+  productId: 221317
+  packageName: OneJS
+  packageVersion: 2.2.5
+  assetPath: Assets/Singtaa/OneJS/Runtime/Utils/EditorInputDialog.cs
+  uploadId: 779887

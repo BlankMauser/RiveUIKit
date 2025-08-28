@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: eb13e62c96305774d95208d7178f0baa
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 2100000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 241774
+  packageName: Gimme DOTS Geometry
+  packageVersion: 2.0.7
+  assetPath: Assets/GimmeDOTSGeometry/Samples/SparseQuadtree/Materials/Floor.mat
+  uploadId: 738471

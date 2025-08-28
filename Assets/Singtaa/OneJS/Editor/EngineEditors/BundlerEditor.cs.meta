@@ -1,0 +1,10 @@
+fileFormatVersion: 2
+guid: 4145240c5ae24ea98d0f09f014d4ec7f
+timeCreated: 1707131259
+AssetOrigin:
+  serializedVersion: 1
+  productId: 221317
+  packageName: OneJS
+  packageVersion: 2.2.5
+  assetPath: Assets/Singtaa/OneJS/Editor/EngineEditors/BundlerEditor.cs
+  uploadId: 779887

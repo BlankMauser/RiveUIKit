@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: a5d224b585d65fa4db10539cdda0d3dc
+AssemblyDefinitionImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 241774
+  packageName: Gimme DOTS Geometry
+  packageVersion: 2.0.7
+  assetPath: Assets/GimmeDOTSGeometry/Samples/CommonCode/Editor/GimmeDOTSGeometry.Samples.PointInPolygon.Editor.asmdef
+  uploadId: 738471
